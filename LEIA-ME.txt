@@ -1,0 +1,24 @@
+POWER CELL — PROTÓTIPO VISUAL
+================================
+
+CONTEÚDO
+- index.html / style.css / app.js: loja virtual demonstrativa.
+- admin.html / admin.css / admin.js: painel administrativo demonstrativo.
+
+COMO ABRIR
+1. Extraia o arquivo ZIP.
+2. Abra index.html no navegador para visualizar a loja.
+3. Abra admin.html para visualizar o painel administrativo.
+4. No painel, use os cartões/itens do menu lateral para navegar entre as telas.
+5. Na loja, teste os filtros, pesquisa e sacola de compras.
+
+IMPORTANTE
+Esta entrega é um protótipo visual. Os dados são fictícios.
+Carrinho usa localStorage apenas para demonstração.
+Não há banco de dados, autenticação, pagamento, frete ou pedidos reais.
+Não publique como loja de produção nem utilize dados reais de clientes.
+
+PRÓXIMA FASE
+Após aprovar o design, revisar as telas e definir os requisitos finais,
+a próxima etapa será implementar Supabase, autenticação, permissões,
+estoque real, financeiro, checkout e integrações.

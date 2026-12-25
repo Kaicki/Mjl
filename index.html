@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b08">
+  <title>POWER CELL | Tecnologia para sua vida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#"><span class="brand-mark">P</span><span>POWER<span class="green">CELL</span><small>TECNOLOGIA E ACESSÓRIOS</small></span></a>
+  <nav class="main-nav"><a class="active" href="#inicio">Início</a><a href="#produtos">Produtos</a><a href="#categorias">Categorias</a><a href="#ofertas">Ofertas</a></nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="searchToggle" aria-label="Pesquisar">⌕</button>
+    <button class="icon-btn" id="accountBtn" aria-label="Minha conta">♙</button>
+    <button class="cart-btn" id="cartOpen">Sacola <span id="cartCount">0</span></button>
+    <button class="mobile-menu" id="mobileMenu">☰</button>
+  </div>
+</header>
+<div class="search-bar hidden" id="searchBar"><input id="searchInput" placeholder="Busque por produto, marca ou categoria..."><button id="searchGo">Pesquisar</button></div>
+<main>
+  <section class="hero wrap" id="inicio">
+    <div class="hero-copy"><div class="eyebrow"><i></i> TECNOLOGIA QUE CONECTA</div><h1>Seu próximo<br><span class="green">nível começa</span><br>aqui.</h1>
+      <p>Os eletrônicos que acompanham seu ritmo. Encontre tecnologia, qualidade e ofertas selecionadas em um só lugar.</p>
+      <div class="hero-actions"><a class="btn-primary" href="#produtos">Explorar produtos <span>↗</span></a><a class="text-link" href="#categorias">Ver categorias <span>→</span></a></div>
+      <div class="hero-proof"><div class="proof-avatars"><b>✓</b><b>★</b><b>+</b></div><span><strong>Compra segura</strong><small>Uma experiência simples e confiável</small></span></div>
+    </div>
+    <div class="hero-art"><div class="hero-glow"></div><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="phone phone-back"><div class="phone-camera"></div></div><div class="phone phone-front"><div class="phone-screen"><div class="screen-island"></div><div class="screen-time">9:41</div><div class="screen-wallpaper"></div></div></div>
+      <div class="floating-tag tag-top"><span>✦</span><div><small>TECNOLOGIA PREMIUM</small><b>Feita para você</b></div></div>
+      <div class="floating-tag tag-bottom"><span class="green">↗</span><div><small>POWER CELL</small><b>Seu mundo conectado</b></div></div>
+    </div>
+  </section>
+  <section class="benefits wrap"><div><span>↗</span><p><b>Produtos selecionados</b><small>Qualidade em cada detalhe</small></p></div><div><span>◇</span><p><b>Compra protegida</b><small>Segurança em primeiro lugar</small></p></div><div><span>⌁</span><p><b>Suporte próximo</b><small>Conte com nossa equipe</small></p></div><div><span>▣</span><p><b>Várias possibilidades</b><small>Opções para o seu dia a dia</small></p></div></section>
+  <section class="section wrap" id="categorias"><div class="section-heading"><div><div class="eyebrow">EXPLORE POR CATEGORIA</div><h2>Encontre o que <span class="green">você procura.</span></h2></div><a class="text-link" href="#produtos">Ver catálogo →</a></div>
+    <div class="category-grid">
+      <button class="category-card" data-category="Smartphones"><span class="category-icon">▯</span><b>Smartphones</b><small>Celulares e iPhones</small><i>↗</i></button>
+      <button class="category-card" data-category="Informática"><span class="category-icon">▣</span><b>Informática</b><small>Notebooks e acessórios</small><i>↗</i></button>
+      <button class="category-card" data-category="Áudio"><span class="category-icon">◖))</span><b>Áudio</b><small>Fones e caixas de som</small><i>↗</i></button>
+      <button class="category-card" data-category="Acessórios"><span class="category-icon">⌁</span><b>Acessórios</b><small>Itens para acompanhar</small><i>↗</i></button>
+    </div>
+  </section>
+  <section class="section wrap" id="produtos"><div class="section-heading"><div><div class="eyebrow">SELEÇÃO POWER CELL</div><h2>Produtos em <span class="green">destaque.</span></h2></div><div class="filter-pills"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Smartphones">Celulares</button><button class="filter" data-filter="Áudio">Áudio</button><button class="filter" data-filter="Acessórios">Acessórios</button></div></div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+  <section class="promo wrap" id="ofertas"><div><div class="eyebrow"><i></i> ESCOLHAS DA SEMANA</div><h2>Mais tecnologia.<br><span class="green">Mais possibilidades.</span></h2><p>Descubra produtos para trabalhar, estudar, criar e se conectar.</p><a href="#produtos" class="btn-primary">Ver seleção <span>↗</span></a></div><div class="promo-art"><div class="promo-disc"></div><div class="promo-device">◉</div><span>POWER<br>CELL</span></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#"><span class="brand-mark">P</span><span>POWER<span class="green">CELL</span><small>TECNOLOGIA E ACESSÓRIOS</small></span></a><p>Conectando você ao que vem pela frente.</p><span>© 2026 POWER CELL. Protótipo demonstrativo.</span></div></footer>
+<div class="drawer-backdrop" id="drawerBackdrop"></div><aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><div><small>SUA SELEÇÃO</small><h3>Minha sacola</h3></div><button id="cartClose">✕</button></div><div id="cartItems" class="cart-items"></div><div class="cart-total"><div><span>Subtotal demonstrativo</span><b id="cartTotal">R$ 0,00</b></div><button class="btn-primary full" id="checkoutBtn">Continuar compra <span>→</span></button><small>Protótipo visual: nenhum pagamento será realizado.</small></div></aside>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
